@@ -1,7 +1,7 @@
 # 📌 FAQ Inteligente com Banco de Dados Vetorial
 
 ### Trabalho Final – Projeto de Banco de Dados  
-**Aluno:** José  
+**Aluno:** José Luis Meneses da Silva
 **Professor:** Anderson Soares  
 **Data:** 03/12/2025  
 
@@ -35,7 +35,7 @@ Este projeto implementa um **FAQ Inteligente baseado em busca semântica**, capa
 # 🎥 Vídeo Demonstrativo
 
 👉 **Insira aqui o link do seu vídeo no YouTube:**  
-`https://youtu.be/SEU-LINK-AQUI`
+`https://drive.google.com/drive/folders/1rdmDC7gaVWIdqQFse5fRmuTkseJKZTLl?usp=sharing`
 
 ---
 
@@ -83,14 +83,9 @@ O RAG fará a busca semântica e o GPT-4.1-mini responderá com base no contexto
 
 # 🖼️ Prints do Funcionamento
 
-Organize imagens na pasta `/prints`, como:
-
 ```
 /prints
-   workflow.png
-   embeddings.png
-   supabase_insert.png
-   chatbot_response.png
+ n8n_workflow.png
 ```
 
 Sugestões de imagens:
@@ -110,9 +105,6 @@ Sugestões de imagens:
 /docs
    Relatorio Tecnico Banco Vetorial.pdf
    Relatorio Tecnico Banco Vetorial.md
-
-/src
-   (opcional)
 
 /prints
    imagens do funcionamento do sistema
